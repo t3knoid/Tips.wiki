@@ -1,5 +1,5 @@
 # Introduction
-PyCharm has a facility to integrate external tools and commands from within the IDE. This provides an opportunity to create to help with [Django development](https://docs.djangoproject.com/en/2.0/intro/tutorial01/).
+[PyCharm](https://www.jetbrains.com/pycharm/download/) has a facility to integrate external tools and commands from within the IDE. This provides an opportunity to create to help with [Django development](https://docs.djangoproject.com/en/2.0/intro/tutorial01/). Note that these instructions are Linux-centric. However, you should be able to easily adapt to other environments.
 
 # Creating a New Tool
 To create a new tool, select File > Settings > Tools > External Tools from the PyCharm menu.
